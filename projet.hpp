@@ -6,7 +6,7 @@
 #include <memory>
 #include <windows.h>
 using namespace std;
-const int MAX = 5;
+const int MAX = 500;
 struct Date
 {
     int jour;
